@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Transaction Fraud Detection Tool
 
 A Python tool that identifies likely fraudulent transactions using
@@ -72,3 +73,7 @@ raised recall to 83.13%.
 This tool is intended as a first-pass filter to reduce manual fraud
 review workload, not as a final fraud determination -- consistent with
 how rule-based/statistical detection is used in real fraud teams.
+=======
+# fraud-detection-tool
+Statistical fraud detection engine validated against real labeled transaction data
+>>>>>>> 5038beeac01da2709b91d83a9969db5d7166e109
