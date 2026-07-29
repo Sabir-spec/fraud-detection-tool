@@ -1,0 +1,22 @@
+FRAUD DETECTION REPORT
+=======================
+
+Total transactions analyzed: 284807
+Total flagged for review: 8071
+Confirmed frauds in flagged set: 409
+Precision: 5.07%
+Recall: 83.13%
+
+METHODOLOGY:
+Each transaction's 28 behavioral pattern features (V1-V28) were
+compared against the dataset's overall mean and standard deviation
+for each feature. Transactions with 3 or more features showing
+statistically extreme values (more than 3 standard deviations from
+normal) were flagged for manual review.
+
+NOTE: This tool is designed as a first-pass filter to reduce manual
+review workload, not as a final fraud determination. An initial
+amount-based approach was tested first and found ineffective
+(only 2.2% recall), since fraud in this dataset tends toward
+smaller transaction amounts, not larger ones -- consistent with
+real-world card-testing fraud patterns.

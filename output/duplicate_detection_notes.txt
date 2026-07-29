@@ -1,0 +1,25 @@
+DUPLICATE PAYMENT DETECTION -- LIMITATION NOTE
+================================================
+
+Initial check flagged 69330 transactions as possible
+duplicates (same amount, within 60 seconds of each other).
+
+However, this figure is misleading and should not be presented
+as genuine duplicate fraud. Investigation showed common round
+amounts (e.g. $1.00) appear over 13,000 times across the dataset,
+from unrelated cardholders. With this many coincidental repeats
+across a high-volume 2-day period, most 'duplicates' found are
+statistical coincidence, not real repeated charges.
+
+ROOT CAUSE: this dataset does not include a cardholder or account
+ID field (anonymized for privacy), which is the field genuinely
+required to detect 'the same person charged twice.' Without it,
+amount + time proximity alone cannot reliably distinguish real
+duplicate fraud from coincidental overlap.
+
+CONCLUSION: duplicate-payment detection, as commonly implemented
+in real fraud systems, requires an account/cardholder identifier.
+This limitation is specific to this anonymized dataset, not to
+the detection technique itself -- on data that includes a proper
+account ID (e.g. a real client's transaction records), this same
+method would be genuinely effective.
