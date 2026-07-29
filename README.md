@@ -1,9 +1,9 @@
-<<<<<<< HEAD
 # Transaction Fraud Detection Tool
 
 A Python tool that identifies likely fraudulent transactions using
 statistical outlier detection, validated against a real, labeled
 fraud dataset.
+
 ## Dataset
 
 This project uses the real Kaggle "Credit Card Fraud Detection" dataset
@@ -28,7 +28,8 @@ and place it at `data/creditcard.csv`.
   dataset (no cardholder ID field) rather than presenting a misleading
   result
 
-## Project structurefraud-detection-tool/
+## Project structure
+fraud-detection-tool/
 data/
 creditcard.csv - real labeled transaction data
 output/
@@ -41,7 +42,10 @@ detect_fraud.py - main outlier detection engine
 detect_duplicates.py - duplicate payment investigation
 make_fraud_chart.py - generates comparison chart
 requirements.txt
-README.md## How to run it
+README.md
+
+
+## How to run it
 
 1. Create and activate a virtual environment:
 
@@ -73,7 +77,3 @@ raised recall to 83.13%.
 This tool is intended as a first-pass filter to reduce manual fraud
 review workload, not as a final fraud determination -- consistent with
 how rule-based/statistical detection is used in real fraud teams.
-=======
-# fraud-detection-tool
-Statistical fraud detection engine validated against real labeled transaction data
->>>>>>> 5038beeac01da2709b91d83a9969db5d7166e109
